@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [WordPressSuite]">
+  <test thread-count="5" name="WordPressTest(failed)">
+    <classes>
+      <class name="tests.WordPressTest">
+        <methods>
+          <include name="testWordPress"/>
+        </methods>
+      </class> <!-- tests.WordPressTest -->
+    </classes>
+  </test> <!-- WordPressTest(failed) -->
+</suite> <!-- Failed suite [WordPressSuite] -->
